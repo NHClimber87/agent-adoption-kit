@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and local config — never commit these
+.env
+*.env
+!.env.example
+
+# Local data / runtime
+data/
+scratch/
+*.db
+*.sqlite
+*.sqlite3
+*.jsonl
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
